@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main-container{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.refresh-btn{
+    padding: 10px 24px;
+    font-size: large;
+    background-color: yellow;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.quote-box{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 12px;
+    width: 465px;
+    height: 160px;
+    border: 2px solid black;
+    background-color: blueviolet;
+    color: white;
+    font-size: large;
+}
+
+.quote-box h2{
+    color: red;
+}

@@ -1,0 +1,16 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.post-item{
+    border: 2px solid black;
+    margin: 4px;
+    padding: 6px;
+    background-color: rgb(40, 206, 224);
+}
+
+.post-item h3{
+    color: red;
+}

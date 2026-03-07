@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.filter-category{
+    display: flex;
+    gap: 12px;
+    padding: 10px;
+}
+.filter-btn{
+    padding: 5px 22px;
+    background-color: chocolate;
+    cursor: pointer;
+}
+
+.content-wrapper{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    padding: 12px;
+}
+.card{
+    padding: 10px 12px;
+    /* border: 2px solid black; */
+    background-color: blueviolet;
+    color: #fff;
+}
+
+.hide{
+   display: none;
+}

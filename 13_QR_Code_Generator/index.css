@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    text-align: center;
+    margin: 24px;
+}
+
+body input{
+    margin: 30px 0px;
+    padding: 10px 14px;
+    width: 400px;
+    font-size: large;
+    color: black;
+    border: 2px solid black;
+    border-radius: 8px;
+}
+body button{
+    margin: 24px 0px;
+    padding: 10px 12px;
+    font-size: large;
+    font-weight: bold;
+    background-color: yellow;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+}
+
+.QR-Box p{
+    font-size: 24px;
+    font-weight: bold;
+
+}
