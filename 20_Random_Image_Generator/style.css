@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.img-container{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 5px;
+    margin-top: 12px;
+}
+
+img{
+    width: 300px;
+    height: 300px;
+}
+.get-images{
+    cursor: pointer;
+    padding: 10px 12px;
+    background-color: blue;
+    color: white;
+    font-size: large;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+}
